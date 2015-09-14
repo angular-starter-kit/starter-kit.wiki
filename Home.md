@@ -1,0 +1,39 @@
+# Starter kit wiki
+
+## Roadmap
+
+This roadmap is subject to frequent evolutions, as we refine the needs and possible solutions.
+
+#### v1
+- Migrate base template to TypeScript, instead of JavaScript (keep JS template in a branch)
+- Improve coding guides
+- Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
+- Fix base template self-documentation (jsdoc, after typescript migration)
+- Improve project template (<s>reponsiveness</s>, context, string format...)
+- Check and fix/corriger npm package install on win/mac/linux, with proxy
+- Improve e2e reporting (coverage) [nice-to-have]
+- Add support for TypeScript unit tests [nice-to-have]
+- Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
+
+#### v2
+- Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
+- Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
+- Yeoman generator for web/mobile?
+- Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
+- More base components (context, data dependencies...) [nice-to-have]
+- Add gulp task to convert HTML partials to Jade [nice-to-have] https://github.com/donpark/html2jade
+- document task with gulp-help? [to be discussed)
+
+#### v3
+- Dedicated repository, registered to bower for
+ - navigation
+ - session/local storage, cache
+ - event bus
+ - authentication
+- Clean bower packages: https://github.com/braddenver/preen
+- Add simple local wiki system (https://www.npmjs.com/package/nodewiki ?)
+- Lint HTML: https://www.npmjs.com/package/html-angular-validate
+- Lint Sass
+
+# To discuss
+- Integrate npm dependencies flatten for windows continous integration
