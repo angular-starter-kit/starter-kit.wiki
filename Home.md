@@ -35,5 +35,17 @@ This roadmap is subject to frequent evolutions, as we refine the needs and possi
 - Lint HTML: https://www.npmjs.com/package/html-angular-validate
 - Lint Sass
 
-# To discuss
+#### To discuss
 - Integrate npm dependencies flatten for windows continous integration
+
+## Documentation to complete
+- TypeScript code style
+- Micro-trainings?
+  - API REST
+  - Tests: what to test, how? (WIP)
+  - Promises
+  - TypeScript basics
+  - JS pitfalls: comparaisons, this, prototype...
+  - App routing organisation: context, view init...
+
+\+ printable cheat sheets? posters?
