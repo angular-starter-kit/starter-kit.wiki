@@ -6,14 +6,14 @@ This roadmap is subject to frequent evolutions, as we refine the needs and possi
 
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a branch)
-- Improve coding guides
+- <s>Improve coding guides</s>
 - Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
 - Fix base template self-documentation (jsdoc, after typescript migration)
 - Improve project template (<s>reponsiveness</s>, context, string format...)
 - Check and fix/corriger npm package install on win/mac/linux, with proxy
+- Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
 - Improve e2e reporting (coverage) [nice-to-have]
 - Add support for TypeScript unit tests [nice-to-have]
-- Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
 
 #### v2
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
