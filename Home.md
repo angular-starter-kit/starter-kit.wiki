@@ -6,7 +6,7 @@ This roadmap is subject to frequent evolutions, as we refine the needs and possi
 
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a branch)
-  * fix module sorting with TypeScript
+  * <s>fix module sorting with TypeScript</s>
   * allow local TSD definitions, better online TSD management and support offline work
 - <s>Improve coding guides</s>
 - Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
