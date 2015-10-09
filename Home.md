@@ -2,7 +2,7 @@
 
 ## Roadmap
 
-This roadmap is subject to frequent evolutions, as we refine the needs and possible solutions.
+This roadmap may be subject to evolutions, as we refine the needs and possible solutions.
 
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
