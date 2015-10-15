@@ -9,12 +9,13 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
   * <s>fix module sorting with TypeScript</s>
   * allow local TSD definitions, better online TSD management and support offline work
 - <s>Improve coding guides</s>
-- Fix base template self-documentation (jsdoc, after typescript migration)
-- Improve project template (<s>fix reponsiveness</s>, context, string format...)
+- Add doc on reverse proxy usage
+- Improve project template (<s>fix reponsiveness, context,</s> string format...)
 - Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
 - <s>Yeoman generator for web/mobile variants</s>
 
 #### v1.5
+- Fix base template self-documentation (jsdoc, after typescript migration)
 - Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
 - Add e2e coverage reporting
 - Investigate support for TypeScript unit tests
