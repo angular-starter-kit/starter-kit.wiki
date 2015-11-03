@@ -20,6 +20,7 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Add e2e coverage reporting
 - Investigate support for TypeScript unit tests
 - Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
+- Fix template accessibility (aria attributes)
 
 #### v2
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
@@ -30,6 +31,7 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - document task with gulp-help? [to be discussed)
 
 #### v3
+- Add documentation on accessibility
 - Dedicated repository, registered to bower for
  - navigation
  - session/local storage, cache
