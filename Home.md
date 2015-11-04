@@ -12,7 +12,7 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Add doc on reverse proxy usage
 - Improve project template (<s>fix reponsiveness, context,</s> string format...)
 - Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
-- <s>Yeoman generator for web/mobile variants</s>
+- <s>Fix template accessibility (aria attributes)</s>
 
 #### v1.5
 - Fix base template self-documentation (jsdoc, after typescript migration)
@@ -20,7 +20,6 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Add e2e coverage reporting
 - Investigate support for TypeScript unit tests
 - Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
-- Fix template accessibility (aria attributes)
 
 #### v2
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
@@ -29,6 +28,7 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - More base components (context, data dependencies...) [nice-to-have]
 - Add gulp task to convert HTML partials to Jade [nice-to-have] https://github.com/donpark/html2jade
 - document task with gulp-help? [to be discussed)
+- <s>Yeoman generator for web/mobile variants</s>
 
 #### v3
 - Add documentation on accessibility
