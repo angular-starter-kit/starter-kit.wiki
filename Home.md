@@ -16,16 +16,16 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 - <s>Fix template accessibility (aria attributes)</s>
 
 #### v2
-- Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
 - Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
 - Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
-- More base components (context, data dependencies...) [nice-to-have]
 - Add gulp task to convert HTML partials to Jade [nice-to-have] https://github.com/donpark/html2jade
-- document task with gulp-help? [to be discussed)
-- <s>Yeoman generator for web/mobile variants</s>
 - Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
+- Yeoman generator for web/mobile variants (WIP)
+- Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
 
 #### vNext
+- Separate tooling for better update management (-> make our own CLI?)
+- More base components (context, data dependencies...) [nice-to-have]
 - Add self-documentation to base template (jsdoc or ngdoc, after typescript migration)
 - Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
 - Add e2e coverage reporting
@@ -40,6 +40,7 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 - Add simple local wiki system (https://www.npmjs.com/package/nodewiki ?)
 - Lint HTML: https://www.npmjs.com/package/html-angular-validate
 - Lint Sass
+- Document tasks with gulp-help? [to be discussed)
 
 #### To discuss
 - Integrate npm dependencies flatten for windows continous integration (see npm 3)?
