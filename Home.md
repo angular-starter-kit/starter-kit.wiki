@@ -2,7 +2,8 @@
 
 ## Roadmap
 
-This roadmap may be subject to evolutions, as we refine the needs and possible solutions.
+This is a prospective roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
+For more precise view of the incoming evolutions, take a look at the milestones.
 
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
@@ -14,13 +15,6 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
 - <s>Fix template accessibility (aria attributes)</s>
 
-#### v1.5
-- Fix base template self-documentation (jsdoc, after typescript migration)
-- Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
-- Add e2e coverage reporting
-- Investigate support for TypeScript unit tests
-- Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
-
 #### v2
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
 - Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
@@ -29,8 +23,13 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Add gulp task to convert HTML partials to Jade [nice-to-have] https://github.com/donpark/html2jade
 - document task with gulp-help? [to be discussed)
 - <s>Yeoman generator for web/mobile variants</s>
+- Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
 
-#### v3
+#### vNext
+- Add self-documentation to base template (jsdoc or ngdoc, after typescript migration)
+- Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
+- Add e2e coverage reporting
+- Investigate support for TypeScript unit tests
 - Add documentation on accessibility
 - Dedicated repository, registered to bower for
  - navigation
@@ -43,13 +42,12 @@ This roadmap may be subject to evolutions, as we refine the needs and possible s
 - Lint Sass
 
 #### To discuss
-- Integrate npm dependencies flatten for windows continous integration
+- Integrate npm dependencies flatten for windows continous integration (see npm 3)?
 
-## Documentation to complete
+## Documentation to add
 - TypeScript code style
 - Micro-trainings?
   - API REST
-  - Tests: what to test, how? (WIP)
   - Promises
   - TypeScript basics
   - JS pitfalls: comparaisons, this, prototype...
