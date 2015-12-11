@@ -20,13 +20,13 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
-  * <s>fix module sorting with TypeScript</s>
+  * fix module sorting with TypeScript
   * allow local TSD definitions, better online TSD management and support offline work
-- <s>Improve coding guides</s>
+- Improve coding guides
 - Add doc on reverse proxy usage
-- Improve project template (<s>fix reponsiveness, context,</s> string format...)
-- Migrate from LESS to Sass (template + gulp + bootstrap), because of Bootstrap v4 [after everything else]
-- <s>Fix template accessibility (aria attributes)</s>
+- Improve project template (fix reponsiveness, context...)
+- Migrate from LESS to Sass (template + gulp + bootstrap)
+- Fix template accessibility (aria attributes)
 
 #### v2
 - Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
