@@ -27,6 +27,7 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 - Improve project template (fix reponsiveness, context...)
 - Migrate from LESS to Sass (template + gulp + bootstrap)
 - Fix template accessibility (aria attributes)
+- Replace CSSO for Clean CSS as it is not maintained
 
 #### v2
 - Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
@@ -71,4 +72,3 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 
 ## Thoughts
 - Investigate WebPack usage
-- Replace CSSO for Clean CSS?
