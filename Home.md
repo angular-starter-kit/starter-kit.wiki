@@ -5,7 +5,7 @@
 This is a prospective roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
 For more precise view of the incoming evolutions, take a look at the milestones.
 
-#### v0
+#### v0 [released]
 - Web project seed (tooling based on gulp-angular yeoman generateor)
 - TypeScript + jshint + jscs
 - Bootstrap + customization entry points
