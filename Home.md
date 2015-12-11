@@ -68,3 +68,6 @@ For more precise view of the incoming evolutions, take a look at the milestones.
   - App routing organisation: context, view init...
 
 \+ printable cheat sheets? posters?
+
+## Thoughts
+- Investigate WebPack usage
