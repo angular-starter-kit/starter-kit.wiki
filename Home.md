@@ -5,6 +5,19 @@
 This is a prospective roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
 For more precise view of the incoming evolutions, take a look at the milestones.
 
+#### v0
+- Web project seed (tooling based on gulp-angular yeoman generateor)
+- TypeScript + jshint + jscs
+- Bootstrap + customization entry points
+- Less + autoprefixer + csso
+- Live reload (browsersync)
+- Unit tests (Karma/Jasmine)
+- E2E tests (Protractor)
+- Images/assets optimisation (imagemin)
+- Base project architecture
+- Development server, with API proxy
+- Gulp + modular tasks for build, dev etc
+
 #### v1
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
   * <s>fix module sorting with TypeScript</s>
