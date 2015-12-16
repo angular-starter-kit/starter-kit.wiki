@@ -18,7 +18,7 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 - Development server, with API proxy
 - Gulp + modular tasks for build, dev etc
 
-#### v1
+#### v1 [released]
 - Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
   * fix module sorting with TypeScript
   * allow local TSD definitions, better online TSD management and support offline work
