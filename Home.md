@@ -1,40 +1,21 @@
 # Starter kit wiki
 
+## History
+
+See the [release page](https://github.com/sinedied/starter-kit/releases) for the content of previous and
+current versions.
+
 ## Roadmap
 
 This is a prospective roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
-For more precise view of the incoming evolutions, take a look at the milestones.
-
-#### v0 [released]
-- Web project seed (tooling based on gulp-angular yeoman generateor)
-- TypeScript + jshint + jscs
-- Bootstrap + customization entry points
-- Less + autoprefixer + csso
-- Live reload (browsersync)
-- Unit tests (Karma/Jasmine)
-- E2E tests (Protractor)
-- Images/assets optimisation (imagemin)
-- Base project architecture
-- Development server, with API proxy
-- Gulp + modular tasks for build, dev etc
-
-#### v1 [released]
-- Migrate base template to TypeScript, instead of JavaScript (keep JS template in a separate branch)
-  * fix module sorting with TypeScript
-  * allow local TSD definitions, better online TSD management and support offline work
-- Improve coding guides
-- Add doc on reverse proxy usage
-- Improve project template (fix reponsiveness, context...)
-- Migrate from LESS to Sass (template + gulp + bootstrap)
-- Fix template accessibility (aria attributes)
-- Replace CSSO for Clean CSS as it is not maintained anymore
+For more precise view of the incoming evolutions, take a look at the [milestones](https://github.com/sinedied/starter-kit/milestones).
 
 #### v2
 - Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
 - Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
 - Add gulp task to convert HTML partials to Jade [nice-to-have] https://github.com/donpark/html2jade
 - Check and fix npm package install on win/mac/linux, with proxy (gulp-imagemin issue)
-- Yeoman generator for web/mobile variants (WIP)
+- Yeoman generator for web/mobile variants, test update support
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
 
 #### vNext
@@ -52,7 +33,6 @@ For more precise view of the incoming evolutions, take a look at the milestones.
 - Document tasks with gulp-help? [to be discussed)
 
 ## Documentation to add
-- TypeScript code style
 - Micro-trainings?
   - API REST
   - Promises
