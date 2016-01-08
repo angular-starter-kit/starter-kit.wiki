@@ -19,25 +19,21 @@ For more precise view of the incoming evolutions, take a look at the [milestones
 - Separate project seed from tools? (to allow different starting seeds?) [nice-to-have]
 
 #### vNext
-- Use WebPack?
+- Use WebPack with CommonJS?
 - Add e2e coverage reporting
 - Investigate support for TypeScript unit tests
+- Investigate css/next
 - Add self-documentation to base template (jsdoc or ngdoc, after typescript migration)
 - Improve doc generation (JSDoc->https://github.com/angular/dgeni or https://github.com/nikhilmodak/gulp-ngdocs)
 - Lint HTML: https://www.npmjs.com/package/html-angular-validate
 - Lint Sass
-- Separate tooling for better update management (-> make our own CLI?)
-- Documentation on accessibility?
-- Clean bower packages (https://github.com/braddenver/preen)?
-- Add simple local wiki system (https://www.npmjs.com/package/nodewiki)?
-- Document tasks with gulp-help? [to be discussed)
+- Separate tooling for better update management? (= make our own CLI?)
+- Documentation on accessibility
 
-## Documentation to add
+## Considered documentation
 - Micro-trainings?
   - API REST
   - Promises
   - TypeScript basics
   - JS pitfalls: comparaisons, this, prototype...
   - App routing organisation: context, view init...
-
-\+ printable cheat sheets? posters?
