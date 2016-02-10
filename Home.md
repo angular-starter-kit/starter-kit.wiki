@@ -40,7 +40,7 @@ For more precise view of the incoming evolutions, take a look at the [milestones
 
 ## Pull request mini-guide
 
-Until typescript (master) / js / mobile branches are merged into a yeoman generation, please follow these rules to submit pull requests:
+Until typescript (master) / js / mobile branches are merged into a yeoman generator, please follow these rules to submit pull requests:
 
 - If your changes applies to typescript / js / mobile, submit a merge to the js branch (it will be merged into master / mobile later)
 
