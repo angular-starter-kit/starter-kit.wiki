@@ -37,3 +37,15 @@ For more precise view of the incoming evolutions, take a look at the [milestones
   - TypeScript basics
   - JS pitfalls: comparaisons, this, prototype...
   - App routing organisation: context, view init...
+
+## Pull request mini-guide
+
+Until typescript (master) / js / mobile branches are merged into a yeoman generation, please follow these rules to submit pull requests:
+
+- If your changes applies to typescript / js / mobile, submit a merge to the js branch (it will be merged into master / mobile later)
+
+- If your changes target only the desktop (typescript / js) branches, submit a merge to the js branch with a note to indicate not to merge it into the mobile branch
+
+- If your changes target only one branch, add a note to explicitely indicate to not merge it into any of the other branches
+
+This will be made easier once 2.0 is completed :)
