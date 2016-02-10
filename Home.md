@@ -38,7 +38,7 @@ For more precise view of the incoming evolutions, take a look at the [milestones
   - JS pitfalls: comparaisons, this, prototype...
   - App routing organisation: context, view init...
 
-## Pull request mini-guide
+## Pull requests mini-guide
 
 Until typescript (master) / js / mobile branches are merged into a yeoman generator, please follow these rules to submit pull requests:
 
