@@ -11,8 +11,6 @@ This is a prospective roadmap that may be subject to evolutions, as we refine th
 For more precise view of the incoming evolutions, take a look at the [milestones](https://github.com/sinedied/starter-kit/milestones).
 
 #### v2
-- Add mobile version: Cordova + ngCordova, Ionic, CrossWalk, dedicated tasks...
-- Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
 - Yeoman generator for web/mobile variants
 
 #### vNext
@@ -22,6 +20,7 @@ For more precise view of the incoming evolutions, take a look at the [milestones
 - Investigate css/next
 - Lint HTML: https://www.npmjs.com/package/html-angular-validate
 - Lint Sass
+- Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
 - Separate tooling for better update management? (= make our own CLI?)
 - Documentation on accessibility
 - Add support for Angular 2
