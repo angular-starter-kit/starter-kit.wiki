@@ -13,17 +13,19 @@ For more precise view of the incoming evolutions, take a look at the [milestones
 #### v2
 - Yeoman generator for web/mobile variants
 
+#### v2.1
+- support for TypeScript unit/e2e tests
+- Add custom icons management: icon-font compilation or svg icons
+- Partial WebPack build with CommonJS support
+
 #### vNext
-- Use WebPack with CommonJS?
-- Add e2e coverage reporting
-- Investigate support for TypeScript unit tests
-- Investigate css/next
-- Lint HTML: https://www.npmjs.com/package/html-angular-validate
-- Lint Sass
-- Add custom icons management: icon-font compilation ou svg->css (class + data-uri)
-- Separate tooling for better update management? (= make our own CLI?)
-- Documentation on accessibility
+- Complete WebPack build
+- Migrate from bower to npm
 - Add support for Angular 2
+- Add e2e coverage reporting
+- Investigate css/next
+- Lint Sass
+- Lint HTML? https://www.npmjs.com/package/html-angular-validate
 
 ## Considered documentation
 - Micro-trainings?
