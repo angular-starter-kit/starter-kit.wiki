@@ -10,25 +10,21 @@ current versions.
 This is a prospective roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
 For more precise view of the incoming evolutions, take a look at the [milestones](https://github.com/sinedied/starter-kit/milestones).
 
-#### v2
-- Yeoman generator for web/mobile variants
-
 #### v2.1
 - support for TypeScript unit/e2e tests
 - Add custom icons management: icon-font compilation or svg icons
 - Partial WebPack build with CommonJS support
 
 #### vNext
-- Complete WebPack build
+- Full WebPack build
 - Migrate from bower to npm
 - Add support for Angular 2
 - Add e2e coverage reporting
 - Investigate css/next
-- Lint Sass
-- Lint HTML? https://www.npmjs.com/package/html-angular-validate
+- Lint Sass/HTML
 
 ## Considered documentation
-- Micro-trainings?
+- Micro-trainings
   - API REST
   - Promises
   - App routing organisation: context, view init...
